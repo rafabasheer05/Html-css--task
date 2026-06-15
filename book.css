@@ -1,5 +1,11 @@
 body{
     margin:0;
+    font-family:Arial;
+    background: #f2f2f2;
+}
+body
+{
+    margin:0;
     background:#f2f2f2;
     font-family:arial;
 }

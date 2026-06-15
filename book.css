@@ -1,0 +1,63 @@
+body{
+    margin:0;
+    background:#f2f2f2;
+    font-family:arial;
+}
+header{
+    backgound:#2f302e;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+nav{
+    background: #444;
+    text-align: center;
+    padding: 15px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+.category,
+.cart,
+.contact{
+    padding: 20px;
+}
+table{
+    width:100%;
+    border-collapse: collapse;
+}
+th{
+    background: #2f302e;
+    color:white;
+}
+th,
+td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align: center;
+}
+form{
+    background: white;
+    padding:20px;
+}
+input,textarea{
+    width:100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+}
+button{
+    width:100%;
+    background: #2f302e;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+footer{
+    background: #2f302e;
+    color:white;
+    text-align: center;
+    padding: 15px;
+}
